@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>हिंद सुखन — साहित्यिक मंच | Demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Mukta:wght@400;500;600;700&family=Tiro+Devanagari+Hindi:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#183541;--muted:#536870;--blue:#087d9e;--deep:#075e78;--paper:#f8f5ec;--white:#fffdf8;--line:#dfd7c4;--copper:#a76541;--serif:"Tiro Devanagari Hindi","Nirmala UI",Georgia,serif;--sans:"Mukta","Nirmala UI",Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.55}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #0c88ad;outline-offset:4px}svg{display:block} .shell{width:min(1280px,calc(100% - 80px));margin:auto}
+.masthead{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.header{height:87px;display:flex;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}.seal{width:57px;height:57px;border-radius:50%;background:radial-gradient(circle at 35% 25%,#75d1e3,#1694b6 55%,#09617e);border:2px solid #fbf6e8;outline:1px solid #6fbbc9;display:grid;place-content:center;color:white;text-align:center;line-height:.95;box-shadow:inset 0 0 0 3px #ffffff38}.seal b{font-family:var(--serif);font-size:29px;position:relative;font-weight:400}.seal b:after{content:"";position:absolute;background:#f78354;width:6px;height:6px;border-radius:50%;right:-2px;top:1px}.seal small{font-size:11px;border-top:1px solid #ffffffa0;padding-top:2px;margin-top:2px}.brandname{font-family:var(--serif);font-size:29px;line-height:1.05;white-space:nowrap}.brandsub{font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:3px}.nav{display:flex;align-items:center;gap:27px;margin-left:auto;font-weight:600;font-size:17px}.nav a{padding:9px 0;position:relative;white-space:nowrap}.nav a:hover,.nav a.active{color:var(--deep)}.nav a.active:after{content:"";position:absolute;bottom:2px;left:0;right:0;height:2px;background:var(--blue)}.iconbtn{width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--ink);display:grid;place-items:center}.iconbtn svg{width:19px;height:19px}.menu{display:none}.headactions{display:flex;gap:8px}
+.hero{margin-top:26px;position:relative;overflow:hidden;min-height:432px;display:grid;grid-template-columns:1fr 1fr;border:1px solid #d8c9ae;background:linear-gradient(105deg,#fffcf3,#f4ead6);border-radius:5px;isolation:isolate}.hero:before,.papergrain:before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.32;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.22' filter='url(%23n)'/%3E%3C/svg%3E");z-index:-1}.hero-copy{padding:51px 12px 46px 53px;align-self:center;position:relative}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--deep);font-size:14px;font-weight:700;letter-spacing:.08em}.eyebrow:before{content:"";width:27px;height:2px;background:var(--copper)}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--serif);font-weight:400}h1{font-size:clamp(46px,5.7vw,83px);line-height:1.14;letter-spacing:-.045em;margin:20px 0 15px;color:#173946}h1 em{font-style:normal;color:var(--blue)}.intro{font-size:20px;line-height:1.55;color:#475e65;max-width:465px}.hero-actions{display:flex;align-items:center;gap:20px;margin-top:25px;flex-wrap:wrap}.primary{display:inline-flex;align-items:center;gap:12px;padding:11px 21px;background:var(--deep);color:white;border:1px solid var(--deep);border-radius:4px;font-weight:700;box-shadow:0 3px 0 #063d4e}.primary:hover{background:#064c62}.textlink{font-weight:700;color:var(--deep);display:inline-flex;align-items:center;gap:8px}.arrow{width:17px;height:17px;display:inline-block;vertical-align:middle}.hero-art{position:relative;display:grid;place-items:center;min-height:400px;padding:10px 10px 8px 0}.hero-art>svg{width:100%;max-height:435px;overflow:visible}.art-caption{position:absolute;bottom:12px;right:23px;font-family:"DM Sans",Arial,sans-serif;color:#687c7c;letter-spacing:.16em;font-size:9px}
+.noticebar{margin-top:18px;display:flex;align-items:center;gap:18px;background:#e8f2ef;border:1px solid #c4d9d6;border-radius:4px;min-height:55px;padding:8px 17px}.notice-tag{display:flex;align-items:center;gap:8px;background:var(--deep);color:white;padding:4px 12px;border-radius:3px;font-weight:600;white-space:nowrap;font-size:15px}.notice-tag svg{width:17px;height:17px}.noticebar button{background:none;border:0;color:var(--ink);text-align:left;padding:3px 0;font-weight:600;flex:1}.noticebar .more{font-size:14px;color:var(--deep);white-space:nowrap}
+.section{padding:43px 0 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:19px}.overline{font-size:12px;font-weight:700;letter-spacing:.16em;color:var(--copper);text-transform:uppercase;line-height:1.4;margin-bottom:5px}.section h2{font-size:clamp(32px,3.4vw,48px);line-height:1.2;letter-spacing:-.035em}.section-head p{color:var(--muted);font-size:17px;margin-top:3px}.filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:18px}.filter{border:1px solid var(--line);background:var(--white);color:var(--muted);padding:4px 15px;border-radius:30px;font-size:16px;font-weight:600}.filter.selected{background:var(--ink);color:white;border-color:var(--ink)}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:19px}.card{border:1px solid var(--line);border-radius:5px;overflow:hidden;background:var(--white);text-align:left;padding:0;color:var(--ink);transition:transform .18s,box-shadow .18s;display:flex;flex-direction:column}.card:hover{transform:translateY(-3px);box-shadow:0 7px 18px #263b421c}.cover{height:176px;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;isolation:isolate}.cover:before{content:"";position:absolute;inset:9px;border:1px solid currentColor;opacity:.32;z-index:-1}.cover:after{content:"";position:absolute;inset:15px;border:1px solid currentColor;opacity:.16;z-index:-1}.cover.blue{background:#c7e4e5;color:#285c6e}.cover.rust{background:#efd6bf;color:#81503e}.cover.sand{background:#e8dfb9;color:#66613d}.cover .glyph{font-family:var(--serif);font-size:104px;line-height:1;opacity:.92;transform:translateY(3px)}.cover .rings{position:absolute;width:146px;height:146px;border:1px solid currentColor;border-radius:50%;opacity:.26;z-index:-1;box-shadow:0 0 0 9px transparent,0 0 0 10px currentColor}.cover .corner{position:absolute;left:22px;top:14px;font-family:Georgia,serif;font-size:13px;letter-spacing:.12em}.cover .motif{position:absolute;width:88px;height:88px;opacity:.45;right:6px;bottom:5px}.cover .motif.left{left:6px;top:6px;transform:rotate(180deg)}.cardbody{padding:16px 19px 18px;flex:1;width:100%}.meta{display:flex;gap:8px;align-items:center;color:var(--copper);font-weight:700;font-size:13px}.meta:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}.card h3{font-size:26px;line-height:1.3;margin:5px 0 3px}.card p{color:var(--muted);font-size:16px}.cardfoot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:13px;padding-top:10px;color:var(--deep);font-weight:600;font-size:15px}
+.archive{margin-top:42px;background:#e8e7d9;border-top:1px solid #d4d0ba;border-bottom:1px solid #d4d0ba;padding:31px 0 35px}.archive .section{padding:0}.writers{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.writer{display:flex;align-items:center;gap:13px;border:1px solid #d5cfba;background:#f8f5e9;padding:13px;border-radius:4px;text-align:left;color:var(--ink)}.writer:hover{background:var(--white)}.monogram{flex-shrink:0;width:49px;height:49px;border:1px solid #a69b7e;border-radius:50%;display:grid;place-items:center;font:24px var(--serif);background:#e4d8b7;color:#385661}.writer strong{font:20px var(--serif);display:block}.writer small{font-size:13px;color:var(--muted)}
+.events{display:grid;grid-template-columns:1fr 1fr;gap:16px}.event{border:1px solid var(--line);border-radius:4px;background:var(--white);padding:19px;display:flex;gap:16px;align-items:center;text-align:left;color:var(--ink)}.datebox{min-width:58px;text-align:center;border:1px solid #c4d9d6;background:#e3efec;color:var(--deep);border-radius:4px;padding:5px}.datebox b{font-size:26px;line-height:1.1;display:block}.datebox small{font-size:13px}.event h3{font-size:24px;line-height:1.25}.event p{color:var(--muted);font-size:15px}.footer{margin-top:45px;background:var(--ink);color:#e9e8d9;padding:26px 0}.footer .shell{display:flex;justify-content:space-between;align-items:center;gap:12px}.footer p{font-size:14px;color:#c7d4d3}.footer b{font:24px var(--serif)}
+dialog{width:min(610px,calc(100% - 30px));max-height:85vh;border:1px solid var(--line);border-radius:8px;background:var(--white);color:var(--ink);padding:25px;box-shadow:0 20px 70px #142e3a44}dialog::backdrop{background:#152d38a6}.dialog-top{display:flex;justify-content:space-between;align-items:start;gap:12px}.dialog-top h2{font-size:32px}.close{background:transparent;border:1px solid var(--line);border-radius:50%;width:34px;height:34px;color:var(--ink);font-size:22px;line-height:1}.dialog-body{margin-top:14px;white-space:pre-line;color:var(--muted)}.searchinput{width:100%;border:1px solid #b6c5c4;border-radius:4px;background:white;color:var(--ink);padding:10px 13px;margin:15px 0}.result{display:block;width:100%;text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line);padding:9px 0;color:var(--ink)}.empty{color:var(--muted);padding:10px 0}.demo-note{font-size:13px;color:var(--muted)}
+@media(min-width:1500px){.hero{min-height:465px}}@media(max-width:1000px){.shell{width:calc(100% - 44px)}.nav{gap:15px}.header{gap:16px}.hero-copy{padding-left:30px}.writers{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.shell{width:calc(100% - 28px)}.header{height:70px}.seal{width:45px;height:45px}.seal b{font-size:24px}.seal small{font-size:9px}.brandname{font-size:24px}.brandsub{font-size:10px}.headactions{margin-left:auto}.menu{display:grid}.nav{display:none;position:absolute;top:69px;left:0;right:0;background:var(--white);border-bottom:1px solid var(--line);padding:10px 20px 16px;flex-direction:column;align-items:stretch;gap:0}.nav.open{display:flex}.nav a{padding:7px 0}.hero{margin-top:14px;grid-template-columns:1fr;min-height:0}.hero-copy{padding:27px 24px 0}h1{font-size:clamp(44px,10vw,69px);margin:13px 0 9px}.intro{font-size:18px}.hero-actions{margin-top:16px;gap:14px}.hero-art{min-height:0;padding:0 18px 10px}.hero-art>svg{max-height:290px}.art-caption{display:none}.noticebar{gap:10px;padding:8px 10px;align-items:start}.noticebar .more{display:none}.noticebar button{font-size:15px;line-height:1.35}.section{padding-top:30px}.cards{grid-template-columns:1fr;gap:12px}.cover{height:145px}.section-head{align-items:start}.writers{grid-template-columns:1fr 1fr;gap:8px}.writer{padding:9px;gap:8px}.monogram{width:35px;height:35px;font-size:18px}.writer strong{font-size:17px}.events{grid-template-columns:1fr}.footer .shell{align-items:start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="background:#183541;color:#fffdf8;text-align:center;padding:4px 12px;font-size:13px">अनौपचारिक डेमो · नमूना सामग्री · Concept preview</div>
+<header class="masthead">
+<div class="shell header">
+<a class="brand" href="#home" aria-label="हिंद सुखन होम">
+<span class="seal" aria-hidden="true"><b>हि</b><small>सुखन</small></span>
+<span><span class="brandname">हिंद सुखन</span><span class="brandsub" style="display:block">साहित्यिक मंच</span></span>
+</a>
+<nav class="nav" id="nav" aria-label="मुख्य मेनू">
+<a class="active" href="#home">होम</a><a href="#works">साहित्य</a><a href="#writers">लेखक</a><a href="#events">प्रतियोगिताएँ</a><a href="#notices">सूचनाएँ</a>
+</nav>
+<div class="headactions">
+<button class="iconbtn" id="searchBtn" aria-label="खोजें"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button>
+<button class="iconbtn menu" id="menuBtn" aria-label="मेनू खोलें" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div>
+</div>
+</header>
+<main id="home" class="shell">
+<section class="hero">
+<div class="hero-copy">
+<div class="eyebrow">हिंदी साहित्य का मंच</div>
+<h1>शब्दों से जुड़ती<br><em>एक दुनिया।</em></h1>
+<p class="intro">कविता, कहानी और शायरी के रंग। रचनाकारों से मिलिए, साहित्य पढ़िए और अपनी रचनात्मक यात्रा आगे बढ़ाइए।</p>
+<div class="hero-actions">
+<a class="primary" href="#works">साहित्य पढ़ें <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h17m-6-6 6 6-6 6"/></svg></a>
+<a class="textlink" href="#events">प्रतियोगिताएँ देखें <span aria-hidden="true">↗</span></a>
+</div>
+</div>
+<div class="hero-art" aria-label="खुली किताब और कलम का चित्र">
+<svg viewBox="0 0 570 420" role="img" aria-label="किताब, कलम और सूरज की साहित्यिक चित्रकारी">
+<defs>
+<pattern id="etch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#255364" stroke-width=".55" opacity=".35"/></pattern>
+<pattern id="fine" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 2.5h5" stroke="#244757" stroke-width=".55" opacity=".5"/></pattern>
+<linearGradient id="arch" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8dfe1"/><stop offset="1" stop-color="#80b6c0"/></linearGradient>
+<linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff8df"/><stop offset="1" stop-color="#e7d6a9"/></linearGradient>
+<clipPath id="archclip"><path d="M130 329V168a155 155 0 0 1 310 0v161z"/></clipPath>
+<g id="sprig" fill="none" stroke="#52777a" stroke-width="1.5" stroke-linecap="round">
+<path d="M0 0Q-18-58 2-125M-5-22Q-30-27-37-43Q-16-41-5-22M-9-42Q-34-47-39-64Q-18-58-9-42M-8-65Q-29-76-31-90Q-13-84-8-65M-3-86Q-18-100-16-113Q-4-103-3-86M-7-33Q15-39 21-56Q2-53-7-33M-9-55Q13-65 17-82Q-2-75-9-55M-5-77Q14-90 14-104Q0-96-5-77M0-103Q13-117 6-131Q-2-119 0-103"/>
+</g>
+</defs>
+<path d="M117 335V169a168 168 0 0 1 336 0v166" fill="none" stroke="#a77853" stroke-width="1.1"/>
+<path d="M124 331V168a161 161 0 0 1 322 0v163" fill="none" stroke="#a77853" stroke-width="2"/>
+<path d="M130 329V168a155 155 0 0 1 310 0v161z" fill="url(#arch)" stroke="#466e75" stroke-width="1.4"/>
+<g clip-path="url(#archclip)">
+<path d="M125 50h325v290H125z" fill="url(#etch)" opacity=".4"/>
+<circle cx="295" cy="119" r="49" fill="#f4cf83" stroke="#956e49" stroke-width="1.3"/>
+<circle cx="295" cy="119" r="42" fill="none" stroke="#a77a4c" stroke-width=".8"/>
+<g stroke="#9a7851" stroke-width="1" opacity=".8">
+<path d="M295 60v-12m23 17 5-12m16 26 10-9m1 29 13-4m-9 26 15 1m-24 23 12 7m-30 9 8 12m-36-8 2 13m-37-21-7 12m-14-32-12 8m1-29-14 3m17-29-13-4m25-20-10-9m33-3-6-13"/>
+</g>
+<g stroke="#4c777e" stroke-width="1.1" fill="none" opacity=".65">
+<path d="M125 216q38-29 77-7t72-4 73-5 101-13M124 228q42-24 81-3t73-6 73-4 96-12M124 238q42-22 85-5t74-5 73-7 94-8M125 249q39-20 80-6t76-4 73-7 94-8"/>
+</g>
+</g>
+<use href="#sprig" transform="translate(113 325) rotate(-23) scale(1.15)"/>
+<use href="#sprig" transform="translate(457 325) rotate(23) scale(-1.05 1.05)"/>
+<path d="M77 355Q280 335 493 357" fill="none" stroke="#a77853" stroke-width="1.2"/>
+<ellipse cx="288" cy="351" rx="184" ry="13" fill="#435e60" opacity=".18"/>
+<!-- Bound volume beneath the open book -->
+<path d="m116 311 168-24 160 30-6 24-157 22-167-31z" fill="#426c78" stroke="#233e49" stroke-width="2"/>
+<path d="m121 313 160 29 155-25-4 17-151 22-160-29z" fill="#e6d7b6" stroke="#354e55" stroke-width="1.2"/>
+<path d="m124 319 157 29 150-24m-306 0 156 28 149-24" fill="none" stroke="#a7906c" stroke-width=".8"/>
+<path d="m112 310 171-27 164 32-166 30z" fill="#7098a0" stroke="#294a57" stroke-width="2"/>
+<!-- Open book -->
+<path d="M100 274q94-31 183 9 79-48 180-23l-18 54q-83-9-160 18-75-21-168-19z" fill="#23677b" stroke="#203f4b" stroke-width="2.4"/>
+<path d="M105 268q88-33 178 13 79-49 174-24l-15 49q-82-8-158 19-78-21-164-19z" fill="#d2bd91" stroke="#425760" stroke-width="1.3"/>
+<path d="M108 264q82-38 175 14 79-51 172-25l-16 45q-78-9-155 23-79-25-161-20z" fill="url(#page)" stroke="#40515a" stroke-width="1.6"/>
+<path d="M283 278q-2 23 1 43M124 296q78-5 153 21m15 0q75-25 144-21" fill="none" stroke="#786d54" stroke-width="1.1"/>
+<g stroke="#927e59" stroke-width="1" fill="none" opacity=".85">
+<path d="M132 266q67-23 132 9m-128-3q63-21 127 9m-123-3q59-19 122 9m-116-3q55-17 116 9m-110-3q50-15 110 9m-98-3q43-11 98 8"/>
+<path d="M302 275q63-34 135-17m-135 23q64-33 132-17m-132 23q63-31 130-17m-130 23q60-28 127-17m-127 23q57-25 124-17m-124 23q52-21 119-17"/>
+</g>
+<path d="M279 319q9 18 3 36l9-5 5 5q4-17-11-36" fill="#a96243" stroke="#71452e" stroke-width="1"/>
+<!-- Feather and shaft -->
+<path d="M326 240q9-82 81-153 11 31-9 72-23 47-72 81z" fill="#f8edcf" stroke="#304e58" stroke-width="1.7"/>
+<path d="M326 240q26-82 79-148" fill="none" stroke="#385563" stroke-width="2"/>
+<g stroke="#6d7974" stroke-width="1" fill="none">
+<path d="M337 212l-2-24m8 12-2-27m9 13-1-29m9 15 1-29m8 14 4-29m8 14 7-26m5 13 7-21M339 210l22-9m-15-5 28-14m-20-1 31-17m-22 1 32-20m-22 3 29-20m-19 3 23-18"/>
+</g>
+<path d="M327 237q-11 21-15 39" fill="none" stroke="#263f4c" stroke-width="2.5"/>
+<g fill="#a77853"><circle cx="104" cy="130" r="2"/><circle cx="470" cy="112" r="2"/><path d="m91 174 3 6 6 3-6 3-3 6-3-6-6-3 6-3zM478 154l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></g>
+<g font-family="Georgia,serif" font-size="9" letter-spacing="2" fill="#84664b"><text x="250" y="388">SAHITYA</text></g>
+<path d="M180 384h53m103 0h53" stroke="#a77853" stroke-width="1"/>
+</svg>
+<span class="art-caption">THE LITERARY ARCHIVE</span>
+</div>
+</section>
+<div class="noticebar" id="notices">
+<span class="notice-tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m3 10 13-5v14L3 14zM16 9l4-2v10l-4-2M6 15l2 6h4l-2-5"/></svg> नवीन सूचना</span>
+<button id="noticeBtn">लेखन प्रतियोगिता का नमूना नोटिस जारी हुआ है। विवरण देखें</button>
+<button class="more" id="allNotices">सभी सूचनाएँ →</button>
+</div>
+<section class="section" id="works">
+<div class="section-head"><div><div class="overline">01 / साहित्य संग्रह</div><h2>रचनाओं की दुनिया</h2><p>कविता, शायरी और कहानियों का चयन</p></div></div>
+<div class="filters" id="filters" aria-label="रचना की श्रेणी">
+<button class="filter selected" data-filter="सभी">सभी</button><button class="filter" data-filter="कविता">कविता</button><button class="filter" data-filter="शायरी">शायरी</button><button class="filter" data-filter="कहानी">कहानी</button>
+</div>
+<div class="cards" id="cards"></div>
+</section>
+</main>
+<div class="archive" id="writers"><div class="shell"><section class="section">
+<div class="section-head"><div><div class="overline">02 / लेखक परिचय</div><h2>साहित्य के रचनाकार</h2><p>हिंदी साहित्य की कुछ प्रमुख आवाज़ें</p></div></div>
+<div class="writers" id="writerList"></div>
+</section></div></div>
+<section class="shell section" id="events">
+<div class="section-head"><div><div class="overline">03 / आयोजन</div><h2>प्रतियोगिताएँ</h2><p>आयोजन की जानकारी और पंजीकरण</p></div></div>
+<div class="events" id="eventList"></div>
+</section>
+<footer class="footer"><div class="shell"><div><b>हिंद सुखन</b><p>साहित्यिक मंच</p></div><p>Demo preview · सभी नमूना रचनाएँ और आयोजन उदाहरण के लिए हैं।</p></div></footer>
+<dialog id="detail"><div class="dialog-top"><h2 id="detailTitle"></h2><button class="close" data-close="detail" aria-label="बंद करें">×</button></div><div class="dialog-body" id="detailBody"></div></dialog>
+<dialog id="searchDialog"><div class="dialog-top"><h2>साहित्य खोजें</h2><button class="close" data-close="searchDialog" aria-label="बंद करें">×</button></div><input class="searchinput" id="query" placeholder="रचना या लेखक का नाम लिखें…" autocomplete="off"><div id="results"></div></dialog>
+<script>
+const works=[
+{title:"सुबह की पहली धूप",type:"कविता",author:"सहज लेखन",glyph:"क",color:"blue",text:"खिड़की पर उतरी धूप की रेखा,\nचुपके से कमरे में आई।\nचाय की प्याली के पास कहीं,\nएक नई सुबह मुस्काई।"},
+{title:"कुछ अनकहे शब्द",type:"शायरी",author:"सहज लेखन",glyph:"श",color:"rust",text:"बातों की भीड़ में एक चुप्पी रह गई,\nकागज़ के कोने पर एक पंक्ति रह गई।\nहमने सोचा था सब कह देंगे आज,\nफिर भी कुछ बात अधूरी रह गई।"},
+{title:"पुरानी किताब का पन्ना",type:"कहानी",author:"सहज लेखन",glyph:"क",color:"sand",text:"अलमारी की सबसे ऊपरी शेल्फ पर एक पुरानी किताब रखी थी। मीरा ने उसे खोला तो बीच में सूखा हुआ नीला फूल मिला। पन्ने के किनारे किसी ने लिखा था, ‘फिर मिलेंगे।’ उसने फूल को वापस रख दिया और किताब को खिड़की के पास ले आई।"},
+{title:"बारिश का आँगन",type:"कविता",author:"सहज लेखन",glyph:"क",color:"blue",text:"आँगन में बूँदें गिनती रहीं,\nछत पर बादल ठहरे थे।\nमिट्टी की खुशबू के भीतर,\nकुछ भूले दिन बिखरे थे।"}
+];
+const writers=[
+{name:"मुंशी प्रेमचंद",initial:"प्रे",desc:"कथा साहित्य",bio:"प्रेमचंद हिंदी और उर्दू के प्रमुख कथाकार थे। गोदान और गबन उनकी प्रसिद्ध रचनाओं में शामिल हैं। यह परिचय डेमो के लिए है।"},
+{name:"कबीर",initial:"क",desc:"संत काव्य",bio:"कबीर की वाणी में सामाजिक चिंतन और आध्यात्मिक प्रश्न प्रमुख हैं। उनकी रचनाओं के प्रमाणित संस्करण का चयन प्रकाशन से पहले किया जाएगा।"},
+{name:"महादेवी वर्मा",initial:"म",desc:"काव्य एवं गद्य",bio:"महादेवी वर्मा छायावाद की प्रमुख कवयित्रियों में गिनी जाती हैं। नीरजा और यामा उनके काव्य संग्रह हैं।"},
+{name:"हरिवंश राय बच्चन",initial:"ब",desc:"काव्य",bio:"हरिवंश राय बच्चन हिंदी के प्रमुख कवियों में शामिल हैं। मधुशाला उनकी प्रसिद्ध कृति है।"}
+];
+const events=[
+{title:"हिंद सुखन लेखन प्रतियोगिता",day:"20",month:"जन",desc:"कविता एवं कहानी · नमूना आयोजन",body:"विषय: अपनी पसंद की मौलिक हिंदी रचना\nअंतिम तिथि: 20 जनवरी 2027\nपंजीकरण का वास्तविक लिंक आयोजक द्वारा जोड़ा जाएगा।"},
+{title:"काव्य पाठ विशेष",day:"05",month:"फर",desc:"काव्य पाठ · नमूना आयोजन",body:"काव्य पाठ का नमूना आयोजन।\nतिथि: 5 फरवरी 2027\nकार्यक्रम की अंतिम जानकारी आयोजक घोषित करेंगे।"}
+];
+const motif='<svg class="motif" viewBox="0 0 90 90" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M5 85Q31 40 79 10M19 65Q5 43 14 34Q28 46 19 65M32 48Q23 25 34 17Q43 32 32 48M48 32Q45 13 57 8Q63 22 48 32M28 55Q53 53 61 40Q42 38 28 55M44 38Q68 37 77 23Q57 23 44 38M60 23Q79 21 85 8Q69 8 60 23"/></svg>';
+const cards=document.getElementById('cards'), detail=document.getElementById('detail'), searchDialog=document.getElementById('searchDialog');
+function showDetail(title,body){document.getElementById('detailTitle').textContent=title;document.getElementById('detailBody').textContent=body;detail.showModal()}
+function showWork(i){const w=works[i];showDetail(w.title,w.type+' · '+w.author+'\n\n'+w.text+'\n\nनमूना रचना')}
+function renderWorks(filter='सभी'){
+ cards.replaceChildren();
+ works.forEach((w,i)=>{
+  if(filter!=='सभी'&&w.type!==filter)return;
+  const el=document.createElement('button');el.className='card';
+  el.innerHTML='<div class="cover '+w.color+'"><span class="corner">HS / '+String(i+1).padStart(2,'0')+'</span><span class="rings"></span><span class="glyph">'+w.glyph+'</span>'+motif+motif.replace('class="motif"','class="motif left"')+'</div><div class="cardbody"><div class="meta">'+w.type+' · नमूना</div><h3>'+w.title+'</h3><p>'+w.author+'</p><div class="cardfoot"><span>रचना पढ़ें</span><span>→</span></div></div>';
+  el.addEventListener('click',()=>showWork(i));cards.append(el);
+ });
+}
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.classList.toggle('selected',x===b));renderWorks(b.dataset.filter)}));
+renderWorks();
+writers.forEach((w,i)=>{
+ const b=document.createElement('button');b.className='writer';b.innerHTML='<span class="monogram">'+w.initial+'</span><span><strong>'+w.name+'</strong><small>'+w.desc+'</small></span>';b.onclick=()=>showDetail(w.name,w.bio);document.getElementById('writerList').append(b);
+});
+events.forEach((e,i)=>{
+ const b=document.createElement('button');b.className='event';b.innerHTML='<span class="datebox"><b>'+e.day+'</b><small>'+e.month+'</small></span><span><h3>'+e.title+'</h3><p>'+e.desc+' · विवरण →</p></span>';b.onclick=()=>showDetail(e.title,e.body);document.getElementById('eventList').append(b);
+});
+document.getElementById('noticeBtn').onclick=()=>showDetail('नवीन सूचना',events[0].body);
+document.getElementById('allNotices').onclick=()=>showDetail('सूचनाएँ','नमूना सूचनाएँ\n\n'+events.map(e=>e.title+' — '+e.day+' '+e.month).join('\n'));
+function search(){
+ const q=document.getElementById('query').value.trim().toLowerCase(), out=document.getElementById('results');out.replaceChildren();
+ const items=[...works.map((w,i)=>({name:w.title,kind:w.type,open:()=>showWork(i)})),...writers.map(w=>({name:w.name,kind:'लेखक',open:()=>showDetail(w.name,w.bio)})),...events.map(e=>({name:e.title,kind:'आयोजन',open:()=>showDetail(e.title,e.body)}))];
+ const found=items.filter(x=>(x.name+' '+x.kind).toLowerCase().includes(q));
+ if(!found.length){out.textContent='कोई परिणाम नहीं मिला।';return}
+ found.forEach(x=>{const b=document.createElement('button');b.className='result';b.textContent=x.name+' · '+x.kind;b.onclick=()=>{searchDialog.close();x.open()};out.append(b)});
+}
+document.getElementById('searchBtn').onclick=()=>{document.getElementById('query').value='';search();searchDialog.showModal();document.getElementById('query').focus()};
+document.getElementById('query').addEventListener('input',search);
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.close).close());
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}));
+const menu=document.getElementById('menuBtn'), nav=document.getElementById('nav');
+menu.onclick=()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open))};
+nav.querySelectorAll('a').forEach(a=>a.onclick=()=>{nav.querySelectorAll('a').forEach(x=>x.classList.toggle('active',x===a));nav.classList.remove('open');menu.setAttribute('aria-expanded','false')});
+</script>
+</body>
+</html>
